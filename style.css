@@ -1,0 +1,131 @@
+:root {
+    --bg-color: #f4f7f6;
+    --card-bg: rgba(255, 255, 255, 0.9);
+    --primary-sage: #7a9e9f;
+    --dark-slate: #2f3e46;
+    --accent-gold: #b5a442;
+    --glass-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: var(--dark-slate);
+    margin: 0;
+}
+
+.navbar {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+
+.navbar-brand b {
+    color: var(--primary-sage);
+}
+
+.nav-link-custom {
+    text-decoration: none;
+    color: var(--dark-slate);
+    font-weight: 600;
+    margin-right: 15px;
+    cursor: pointer;
+    opacity: 0.5;
+    transition: 0.3s;
+}
+
+.nav-link-custom.active {
+    opacity: 1;
+    border-bottom: 2px solid var(--primary-sage);
+}
+
+.card-glass {
+    background: var(--card-bg);
+    border-radius: 15px;
+    padding: 2.5rem;
+    box-shadow: var(--glass-shadow);
+    border: 1px solid rgba(255,255,255,0.3);
+    backdrop-filter: blur(10px);
+}
+
+.index-display {
+    font-size: 6rem;
+    font-weight: 800;
+    color: var(--primary-sage);
+    transition: color 0.4s ease;
+}
+
+.btn-primary-custom {
+    background-color: var(--dark-slate);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-primary-custom:hover {
+    background-color: var(--primary-sage);
+}
+
+.btn-auth {
+    background: transparent;
+    border: 1px solid var(--dark-slate);
+    padding: 6px 16px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    transition: 0.2s;
+}
+
+.btn-auth:hover {
+    background: var(--dark-slate);
+    color: white;
+}
+
+/* To-Study List Styles */
+.todo-item {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #edf2f4;
+}
+
+.todo-text {
+    flex-grow: 1;
+    margin-left: 15px;
+    font-weight: 500;
+}
+
+.todo-text.completed {
+    text-decoration: line-through;
+    color: #adb5bd;
+}
+
+.btn-remove {
+    background: #ffeded;
+    color: #e63946;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-remove:hover {
+    background: #e63946;
+    color: white;
+}
+
+.hidden { 
+    display: none !important; 
+}
+
+/* Slider */
+.form-range::-webkit-slider-thumb {
+    background: var(--dark-slate);
+}
